@@ -26,7 +26,6 @@ require.config({
 
         "TreeMap": BGPLAY_LIB_URL + "TreeMap",
         "dateFormat": BGPLAY_LIB_URL + "dateFormat",
-        //"xdomainajax": BGPLAY_LIB_URL + "jquery.xdomainajax",
 
         "compatibilityTricks": BGPLAY_UTILS_URL + "compatibilityTricks",
         "validator": BGPLAY_UTILS_URL + "validator",
@@ -98,12 +97,6 @@ require.config({
                 'model',
                 'MainView'
             ]
-        },
-        "xdomainajax":{
-            deps:[
-                'jquery'
-            ],
-            exports: "$"
         },
         "MainView": {
             deps:[

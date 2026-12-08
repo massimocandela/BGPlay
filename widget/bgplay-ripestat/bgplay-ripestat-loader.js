@@ -94,12 +94,6 @@ require.config({
                 'MainView'
             ]
         },
-        "xdomainajax":{
-            deps:[
-                'jquery'
-            ],
-            exports: "$"
-        },
         "MainView": {
             deps:[
                 'backbone',

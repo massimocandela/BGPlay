@@ -166,16 +166,16 @@ var BGPlay = function(domElement){
         if (!this.environment.skipDump && !this.environment.streamInitialDump){
 
             url = this.environment.jsonWrap.getJsonUrl(params);
-            $.getJSON(
-                url + "&callback=?",
-                {},
-                function(json){
+            $.ajax({
+                url: url,
+                dataType: "json",
+                success: function(json){
                     run.call($this, json.data);
                     if ($this.environment.updateWithStreaming && !$this.streamingAdapter){
                         $this.streamingAdapter = new StreamingAdapter(environment);
                     }
                 }
-            );
+            });
 
         } else if (!this.environment.skipDump && this.environment.streamInitialDump){
             this.streamingConnected = true;
